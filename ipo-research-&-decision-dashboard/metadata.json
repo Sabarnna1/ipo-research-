@@ -1,0 +1,6 @@
+{
+  "name": "IPO Research & Decision Dashboard",
+  "description": "Comprehensive Indian IPO research terminal with transparent 100-point Rubrik scoring, sentiment vs fundamentals analysis, risk flags, and IPO Ji data integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
